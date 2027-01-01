@@ -62,4 +62,4 @@ jobs:
             - [X] Update TypeScript declaration file
           commit-message: "chore: Update the GitHub GraphQL schema and output typings"
           title: "chore: Update the GitHub GraphQL schema and output typings"
-          token: ${{ secrets.BOT_PAT }}
+          token: ${{ secrets.NUXT_GITHUB_SECRET }}
