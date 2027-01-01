@@ -1,4 +1,4 @@
-ARG NODE_VERSION=lts-alpine
+ARG NODE_VERSION=24-alpine
 FROM node:${NODE_VERSION} AS base
 LABEL authors="nicholas5538"
 LABEL version="1.0"
