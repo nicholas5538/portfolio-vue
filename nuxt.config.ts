@@ -8,10 +8,10 @@ const largeModules = ["radix-vue", "@lottiefiles/dotlottie-vue"];
 
 export default defineNuxtConfig({
   modules: [
+    "@nuxt/eslint",
+    "@nuxt/fonts",
     "@nuxt/image",
     "@nuxt/test-utils/module",
-    "@nuxtjs/google-fonts",
-    "@nuxt/eslint",
   ],
   plugins: ["~/plugins/Lottie.client"],
   devtools: {
@@ -161,12 +161,16 @@ export default defineNuxtConfig({
     },
   },
   telemetry: false,
-  googleFonts: {
-    display: "swap",
-    families: {
-      Montserrat: {
-        wght: "400..700",
+  fonts: {
+    families: [
+      {
+        name: "Montserrat",
+        provider: "google",
+        display: "swap",
+        weights: ["400 700"],
+        styles: ["normal"],
+        global: true,
       },
-    },
+    ],
   },
 });
